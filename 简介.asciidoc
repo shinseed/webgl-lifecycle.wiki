@@ -36,7 +36,7 @@
 
 # 计划
 image::https://raw.githubusercontent.com/shinseed/webgl-lifecycle/master/static/img/gl.png[初步计划图]
-
+http://naotu.baidu.com/file/5f44828aa0bcdd7758e2f3c47302d49c?token=9fb8f3ebd9842204
 # 使用(只是demo占个坑先)
 1.npm install || yarn install
 
